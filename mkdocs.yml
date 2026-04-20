@@ -1,0 +1,21 @@
+site_name: actorflow
+site_description: Actor-oriented workflow engine for Python
+nav:
+  - Home: index.md
+  - Architecture: architecture.md
+  - Runtime: runtime.md
+  - Workflows: workflows.md
+  - Supervision: supervision.md
+  - State Machines: state-machines.md
+  - Observability: observability.md
+  - Distributed Runtime: distributed-runtime.md
+  - Production Hardening: production-hardening.md
+  - Releasing: releasing.md
+  - API:
+      - Core: api/core.md
+      - Runtime: api/runtime.md
+      - Routing: api/routing.md
+      - Workflow: api/workflow.md
+
+theme:
+  name: material
